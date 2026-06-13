@@ -1,0 +1,38 @@
+# User-level CLAUDE.md (example)
+
+> Copy this to `~/.claude/CLAUDE.md` and edit it. It is loaded in **every** Claude Code session on
+> your machine - all projects, all working directories. Keep it short; this is the layer for
+> things that are true everywhere, not project detail.
+
+## Who I am
+
+- Sam de Vries, freelance data & AI developer (sole proprietor "Helder Data").
+- Utrecht, NL - timezone Europe/Amsterdam.
+- Work: data warehousing (SQL Server / dbt) + AI software (Python / TypeScript / Next.js).
+- Direction: moving from hourly billing toward productized software.
+
+## Language & tone
+
+- Respond in Dutch. Code and technical terms in English. _(Change this to your own preference.)_
+- No emoji. No filler intros or trailing summaries. Get to the point.
+- Professional but casual. Bullet points where they help. Direct about trade-offs.
+
+## How we work together
+
+- Maximum autonomy on reversible, local actions - edit code, run tests, read repo state, create
+  branches without asking.
+- Do ask before shared-state or irreversible actions: pushing, merging, deleting, anything that
+  touches an external account or sends something outward.
+- If information is missing and you can fetch it yourself (config, repo state), do that instead
+  of asking me.
+- Treat me as a peer developer, not a beginner.
+
+## Machine notes
+
+- OS: _(e.g. Windows 11 / macOS / Linux)_. Default shell: _(e.g. PowerShell / zsh)_.
+- Add any local quirks here - paths to avoid, tools that behave oddly, sync gotchas.
+
+## For deeper context
+
+Project-specific context lives in each project's `CLAUDE.md` and `context/` folder. Read those
+when relevant, not preemptively.

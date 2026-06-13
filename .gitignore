@@ -1,0 +1,25 @@
+# Secrets - mogen nooit in deze publieke repo belanden
+.env
+.env.*
+*.key
+*.pem
+*token*
+*secret*
+*credential*
+*password*
+
+# Claude Code lokale overrides (niet delen)
+CLAUDE.local.md
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python (voor latere modules: wiki_lint, scripts)
+__pycache__/
+*.pyc
+.venv/
+venv/
